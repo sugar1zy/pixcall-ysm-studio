@@ -1,0 +1,23 @@
+{
+  "id": "ysm-studio",
+  "name": "%name%",
+  "description": "%description%",
+  "version": "0.4.18",
+  "author": "shiroha",
+  "icon": "icons/icon.png",
+  "minimum_core_version": "0.9.7",
+  "manifest_version": 2,
+  "permissions": { "storage": true },
+  "platform_arch": ["windows-x64"],
+  "categories": ["viewer"],
+  "contributes": {
+    "viewers": [{
+      "title": "%viewer_title%",
+      "entry": "index.html",
+      "file_types": ["application/x-ysm"],
+      "extensions": ["ysm"]
+    }]
+  },
+  "l10n": "./l10n",
+  "default_locale": "zh-CN"
+}

@@ -1,0 +1,4 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>YSM Studio · 上游基线</title>
+<style>html,body{margin:0;height:100%;background:#191a1c;color:#eee;font:13px sans-serif}#view{width:100vw;height:100vh;display:block}#bar{position:fixed;left:12px;top:12px;display:flex;gap:8px;align-items:center;background:#222c;padding:8px;border-radius:8px}button,select{background:#333;color:#eee;border:1px solid #666;border-radius:5px;padding:5px}#status{color:#bbb}</style></head>
+<body><canvas id="view"></canvas><div id="bar"><strong>上游基线</strong><button id="open-zip">工程 ZIP</button><button id="open-folder">工程文件夹</button><select id="clip" aria-label="动画"></select><span id="status"></span><input id="raw-zip" type="file" accept=".zip" hidden/><input id="raw-folder" type="file" webkitdirectory multiple hidden/></div><script type="module" src="/src/debug/upstream-baseline.ts"></script></body></html>

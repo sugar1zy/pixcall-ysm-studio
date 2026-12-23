@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" href="data:," />
+    <title>YSM Studio</title>
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="view" aria-label="YSM 模型三维视口"></canvas>
+      <header class="topbar">
+        <div class="brand"><span class="mark" aria-hidden="true"></span><strong>YSM Studio</strong><span id="model-name" class="model-name">正在载入模型…</span></div>
+        <span id="runtime" class="runtime">等待运行时</span>
+        <div class="project-actions"><button id="open-zip" class="project-button" type="button">工程 ZIP</button><button id="open-folder" class="project-button" type="button">工程文件夹</button><input id="raw-zip" type="file" accept=".zip,application/zip" hidden /><input id="raw-folder" type="file" webkitdirectory multiple hidden /></div>
+        <button id="panel-toggle" class="panel-toggle" type="button" aria-controls="panel" aria-expanded="true">控制</button>
+      </header>
+      <div id="status" class="status" role="status">正在读取模型…</div>
+      <span class="hint">拖动旋转 · 滚轮缩放 · 右键平移</span>
+      <aside id="panel" class="panel" aria-label="模型动作与外观控制">
+        <div class="panel-body">
+          <section class="transport" aria-label="播放控制">
+            <div class="transport-row">
+              <button id="play" class="primary" type="button" disabled>暂停</button>
+              <button id="reset" class="icon-button" type="button" disabled>重置视角</button>
+              <label class="seg"><span class="sr-only">播放倍速</span><select id="speed" aria-label="播放倍速" disabled><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>
+            </div>
+            <label class="scrub"><span class="sr-only">动作进度</span><input id="progress" type="range" min="0" max="1" step="0.01" value="0" disabled /><output id="clock" class="mono">0.00 / 0.00 s</output></label>
+            <label class="loop-label"><input id="loop" type="checkbox" checked disabled />循环播放</label>
+            <label class="loop-label sound-label" title="播放模型动画自带的音效；首次交互后解锁声音"><input id="sound" type="checkbox" checked disabled />声音</label>
+            <label class="loop-label showcase-label" title="播放模型声明的预览展示动画，可能显示模型自带的展示框"><input id="showcase" type="checkbox" disabled />预览展示模式</label>
+          </section>
+          <section class="section" aria-labelledby="actions-title">
+            <h2 id="actions-title" class="section-title"><span>动作</span><span id="action-count"></span></h2>
+            <div id="actions"><p class="empty">载入模型后显示可用动作。</p></div>
+          </section>
+          <section class="section" aria-labelledby="look-title">
+            <h2 id="look-title" class="section-title"><span>外观</span><span id="look-count"></span></h2>
+            <div id="texture-wrap" hidden><label class="field"><span class="field-title">贴图变体</span><select id="texture" class="texture-select" aria-label="贴图变体"></select></label></div>
+            <div id="forms"><p class="empty">该模型未声明可调外观。</p></div>
+          </section>
+        </div>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+:root {
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  color: #e8e8e8;
+  background: #1c1c1c;
+  font-size: 13px;
+}
+* { box-sizing: border-box; }
+html, body, #app { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { background: #1c1c1c; }
+#app { position: relative; display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+#view { display: block; width: 100%; height: 100%; outline: none; touch-action: none; }
+.hud {
+  position: absolute; inset: 0 0 auto; display: flex; justify-content: space-between; align-items: center;
+  gap: 8px; padding: 12px 16px; pointer-events: none; color: #f1f1f1;
+}
+.tag { margin-left: 8px; color: #ffad66; font-size: 11px; letter-spacing: .04em; }
+.mono { font: 11px/1.5 Consolas, "Courier New", monospace; color: #a9a9a9; }
+.controls {
+  position: static; width: min(820px, calc(100% - 24px)); margin: 0 auto 12px; justify-self: center;
+  display: grid; gap: 9px; padding: 11px 12px; border: 1px solid #3b3b3b; border-radius: 8px;
+  background: rgb(29 29 29 / 92%); box-shadow: 0 8px 28px rgb(0 0 0 / 28%);
+}
+.row { display: flex; flex-wrap: wrap; gap: 8px; }
+button, select {
+  min-height: 36px; border: 1px solid #464646; border-radius: 5px; padding: 0 10px;
+  background: #2b2b2b; color: #ededed; font: inherit;
+}
+button { cursor: pointer; min-width: 64px; }
+button:hover, select:hover { background: #343434; border-color: #626262; }
+button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid #ffad66; outline-offset: 2px; }
+#anim { flex: 1 1 120px; min-width: 0; }
+.scrub { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.scrub input { flex: 1; min-width: 0; accent-color: #ff9a4d; }
+.scrub output { width: 46px; text-align: right; }
+#status { color: #bcbcbc; overflow-wrap: anywhere; }
+#status.error { color: #ff9c8f; }
+details { color: #aaa; }
+summary { cursor: pointer; width: fit-content; }
+pre { margin: 8px 0 0; max-height: 112px; overflow: auto; white-space: pre-wrap; color: #bdbdbd; font: 11px/1.55 Consolas, monospace; }
+@media (max-width: 520px) {
+  .hud { padding: 10px 12px; }
+  .controls { width: calc(100% - 16px); margin-bottom: 8px; }
+  #runtime { max-width: 45%; text-align: right; }
+  button { min-height: 40px; }
+  select { min-height: 40px; }
+}

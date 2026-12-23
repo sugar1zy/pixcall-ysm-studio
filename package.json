@@ -1,0 +1,22 @@
+{
+  "name": "pixcall-ysm-studio",
+  "version": "0.4.18",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit --skipLibCheck && vite build --mode production",
+    "dev": "vite --host 127.0.0.1 --port 5178",
+    "deploy": "node scripts/deploy.mjs"
+  },
+  "dependencies": {
+    "pixcall": "0.2.1",
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "8.1.5",
+    "vite-plugin-static-copy": "4.1.1",
+    "@types/three": "0.186.0"
+  }
+}

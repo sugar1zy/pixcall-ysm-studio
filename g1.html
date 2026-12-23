@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>YSM Studio · G1 调试页</title>
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="view" aria-label="YSM 模型三维视口"></canvas>
+      <header class="hud">
+        <div><strong>YSM Studio</strong><span class="tag">G1 · 调试</span></div>
+        <span id="runtime" class="mono"></span>
+      </header>
+      <section class="controls" aria-label="G1 调试控件">
+        <div class="row">
+          <button id="play" type="button">暂停</button>
+          <select id="anim" aria-label="调试动画"></select>
+          <button id="reset" type="button">重置取景</button>
+        </div>
+        <label class="scrub">时间 <input id="time" type="range" min="0" max="1" step="0.01" value="0" /><output id="clock" class="mono">0.00s</output></label>
+        <div id="status" role="status">正在读取原始 miku 工程…</div>
+        <details><summary>诊断</summary><pre id="diag">-</pre></details>
+      </section>
+    </main>
+    <script type="module" src="/src/debug/main.ts"></script>
+  </body>
+</html>

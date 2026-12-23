@@ -1,0 +1,13 @@
+.file-button {
+  position: relative; display: inline-flex; align-items: center; min-height: 36px; padding: 0 10px;
+  border: 1px solid #464646; border-radius: 5px; background: #2b2b2b; color: #ededed; cursor: pointer;
+}
+.file-button:hover { background: #343434; border-color: #626262; }
+.file-button:focus-within { outline: 2px solid #ffad66; outline-offset: 2px; }
+.file-button input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+#sample { flex: 1 1 160px; min-width: 0; max-width: 100%; }
+.controls .row + .row { margin-top: 1px; }
+@media (max-width: 520px) {
+  .file-button { min-height: 40px; }
+  .controls { max-height: 46vh; overflow: auto; }
+}

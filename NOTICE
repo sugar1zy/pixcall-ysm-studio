@@ -1,0 +1,24 @@
+YSM Studio
+Copyright 2026 shiroha and contributors
+
+This product is licensed under the Apache License, Version 2.0.
+See LICENSE and LICENSES/Apache-2.0-upstream.txt for the license text.
+
+This product includes or adapts software from:
+
+* YSM Model Manager (https://github.com/eghrhegpe/ysm-model-manager),
+  Copyright 2026 YSM Model Manager Contributors, Apache License 2.0.
+  The preview-3d and animation utility sources were vendored from commit
+  d74f850ff3f1ca30af20195ecb77a5f7785f770e. Local changes include integration
+  with this viewer, optional Molang resolvers, animation compatibility fixes,
+  and the sound_effects parser/playback bridge. See
+  LICENSES/ysm-model-manager-NOTICE.txt.
+* YSMParser v0.4.1 (https://github.com/OpenYSM/YSMParser), MIT License.
+* MolangJS (https://github.com/JannisX11/molangjs), Copyright (c) 2019 JannisX11,
+  MIT License, embedded through the upstream animation utilities.
+* Three.js, Copyright (c) 2010-2026 three.js authors, MIT License.
+* Pixcall plugin SDK, Copyright (c) 2026-present Pixcall, MIT License.
+
+Full third-party notices are in THIRD-PARTY-NOTICES.md and LICENSES/.
+YSM Studio is an independent community project and is not affiliated with or
+endorsed by Pixcall, Mojang, Microsoft, or the upstream projects.
